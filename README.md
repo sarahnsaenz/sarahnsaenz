@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Sarah 👋
 
-<!--
-**sarahnsaenz/sarahnsaenz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Graduate student pursuing an M.S. in Business Analytics and AI with a passion for healthcare analytics, machine learning, and process improvement.
 
-Here are some ideas to get you started:
+## Areas of Interest
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Healthcare Analytics
+- Data Analytics
+- Machine Learning
+- Artificial Intelligence
+- Business Intelligence
+- Process Automation
+
+## Skills
+
+- Python
+- SQL
+- R
+- Power BI
+- Tableau
+- Excel
+- Power Automate
+
+## Currently Learning
+
+- Machine Learning
+- Advanced SQL
+- Data Engineering
+- Healthcare Analytics
